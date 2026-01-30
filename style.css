@@ -1,0 +1,52 @@
+body{
+    color: blue;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+.header-section{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 10%;
+    background-color: #333;
+    color: white;
+}
+
+/* Content */
+.my-biography{
+    background-color: #f4f4f4;
+    padding: 50px;
+    min-height: 200px;
+}
+
+.sidebar{
+    background-color: green;
+    color: white;
+    padding: 20px;
+}
+
+/* Footer */
+.footer-section{
+    background-color: #222;
+    color: #888;
+    padding: 10px;
+    text-align: center;
+    font-size: 12px;
+}
+
+.cta-button {
+    background-color: #ff4757;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3; /* Makes the change smooth, not instant */
+}
+
+.cta-button:hover {
+    background-color: #ff6b81;
+    transform: translatey(-3px); /*Lifts the button up slightly */
+    box-shadow: 0 5px 15px rgba (0,0,0,0.2);
+}
